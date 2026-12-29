@@ -1,0 +1,17 @@
+{
+ "name": "fru4_fgr",
+ "group": "P4_FRUSTUM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the median of the frustum points",
+ "metric": "val objects with centre error < 0.5 m (class mean, given 2D boxes)",
+ "value": 0.6259,
+ "chance": 0.3888,
+ "first10_loss": 2.84229,
+ "last10_loss": 0.90906,
+ "gpu_h": 0.034,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:38",
+ "notes": "FGR (Wei et al. 2021): 3D pseudo boxes from the 2D boxes by geometry alone (ground removal, region growing, tightest box consistent with the 2D box edges), then a Frustum PointNet trained on them; class values [0.529, 0.756, 0.593], reference [0.064, 0.625, 0.477]; median heading error 7.7 deg (modulo 180); 12867 train / 3593 val objects, 12000 steps, batch 64; pseudo boxes for 1.00 of the objects, 0.620 of them within 0.5 m (checked only, not used); peak VRAM 1.7 GiB; seed 777"
+}
